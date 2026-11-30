@@ -1,0 +1,21 @@
+{
+  "name": "loka-ai-bridge-mcp",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Local, restricted MCP prototype for LOKA AI Bridge",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "wrangler": "^4.169.1"
+  }
+}

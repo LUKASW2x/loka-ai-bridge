@@ -1,0 +1,14 @@
+node_modules/
+.env
+*.log
+.DS_Store
+
+# Cloudflare local secrets and state
+.dev.vars
+.dev.vars.*
+.wrangler/
+
+# Cloudflare local secrets and state
+.dev.vars
+.dev.vars.*
+.wrangler/

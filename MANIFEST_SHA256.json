@@ -1,0 +1,14 @@
+{
+  "files": [
+    {
+      "path": "README_AR.txt",
+      "size_bytes": 792,
+      "sha256": "de2b5efbe345e24641332280b7cbf463a787dfb7065dee10bd08d816efe2e9c5"
+    },
+    {
+      "path": "tests/mcp-tools-test.js",
+      "size_bytes": 3806,
+      "sha256": "166b3a5618a9e5f345a0b5ddcf799c0e771a6eaddee261bcdaa105fe7b4851f5"
+    }
+  ]
+}
